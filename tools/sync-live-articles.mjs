@@ -2,7 +2,7 @@ import { promises as fs } from "node:fs";
 import path from "node:path";
 
 const workspaceRoot = process.cwd();
-const siteRoot = "https://hhtech.github.io/XingFu-Blog";
+const siteRoot = "https://blog.sunmer.top";
 const defaultOutputFiles = [
   path.join(workspaceRoot, "site-public", "admin", "articles-index.json"),
   path.join(workspaceRoot, "static", "admin", "articles-index.json"),

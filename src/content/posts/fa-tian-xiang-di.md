@@ -8,7 +8,7 @@ categories: []
 tags: []
 ---
 
-![](https://hhtech.github.io/XingFu-Blog/upload/1000060268.jpg)
+![](https://blog.sunmer.top/upload/1000060268.jpg)
 
 ![]()
 
