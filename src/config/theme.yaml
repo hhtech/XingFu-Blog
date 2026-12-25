@@ -6,7 +6,7 @@ site:
   favicon: favicon.png
   pageSize: 6
 global:
-  avatar: avatar.png
+  avatar: "blog-helper-avatar-0dae6fa84094750599bf4514.png"
   rss: true
   i18n: false
   search: false
